@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Works — Hypercar Aerodynamics Lab",
+  "description": "Interactive 3D wind-tunnel aerodynamics laboratory and engineering showcase for the Kestrel R-One track hypercar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
